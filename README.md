@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Dhruv Patel 👋
+Software developer (fresher) from Ahmedabad, India.
+MSc.IT student (Web & Mobile Application Development).
 
-<!--
-**dhruvpatel161104/dhruvpatel161104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
+Java • Flutter • Python • C/C++ • SQL • HTML/CSS
 
-Here are some ideas to get you started:
+## Projects
+- **FitBudget** – budget-based diet and workout planner for Indian users
+- **Fitness Tracker App** – workout and calorie tracking app (Java, XML, SQL)
+- **SuperStore** – sales calculation with 2D arrays in Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+Git/GitHub, REST APIs, Python for AI/ML
+
+## Contact
+📧 dhruv01611@gmail.com | 🌐 dhruvpatel-dev.netlify.app | 💼 linkedin.com/in/dhruvpateldev
